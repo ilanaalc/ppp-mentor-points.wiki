@@ -1,5 +1,3 @@
-## 📄 Condições de Teste - API MentorPoints
-
 Este documento detalha as condições de teste para a API MentorPoints, modeladas com base na norma ISO-29119-3.
 
 ---
