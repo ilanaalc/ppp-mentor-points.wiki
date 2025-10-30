@@ -1,11 +1,3 @@
-A Heuristica de VADER se baseia em um modelo para testes de API que se baseia em Verbs (Verbos), Authorization (Autorização), Data (Dados), Errors (Erros) e Responsiveness (Capacidade de resposta). Com isso, além das validações quanto as regras de negócio da API Mentor Points, foram considerados as seguintes validações:
-
-1 V - Envio de métodos não esperados para as operações (POST como PUT/ POST como DELETE)
-2 A - Utilização de operações com tokens inválidos/não autorizados 
-3 D - Envio de corpo da requisição com formato de dados fora do especificado (string como number / boolean como string)
-4 E - Erros coerentes com ação - Status code 400 para erros de usuário e 500 para erros de servidor
-5 R - Tempo de resposta para múltilplas ações simultêneas na execução das operações 
-
 ## 🎯 Estratégia de Teste: Aplicação da Heurística VADER
 
 Para garantir a qualidade, segurança e robustez da API MentorPoints, adotei a Heurística VADER (Verbs, Authorization, Data, Errors, Responsiveness) como guia para a exploração e o planejamento de testes.
