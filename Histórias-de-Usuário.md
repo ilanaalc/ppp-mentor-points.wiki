@@ -209,7 +209,6 @@ Cenário 5: Tentativa de registro sem autorização
 **Para que** eu possa acompanhar conquistas pessoais e coletivas da turma  
 
 #### Critérios de Aceite:
-- Qualquer usuário autenticado pode visualizar cupons por turma
 - Listagem por turma deve incluir nome do aluno para cada cupom
 - Administradores nunca devem aparecer nas listagens de cupons
 - Cupons devem estar ordenados por data de obtenção (mais recentes primeiro)
