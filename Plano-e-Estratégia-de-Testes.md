@@ -70,8 +70,8 @@ Baseado na ISO-29119-3.
 
 | ID | Condição | Resultado Esperado | Camada |
 | :--- | :--- | :--- | :--- |
-| 001 | Registro de conclusão do desafio informando todos os dados obrigatórios válidos e utilizando credenciais de um usuário administrador | Deve registrar a conclusão do desafio com sucesso e gerar um cupom para o aluno informado | API API |
-| 002 | Registro de conclusão do desafio informando o nome de um aluno não existente e utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o nome do aluno informado não existe | |
+| 001 | Registro de conclusão do desafio informando todos os dados obrigatórios válidos e utilizando credenciais de um usuário administrador | Deve registrar a conclusão do desafio com sucesso e gerar um cupom para o aluno informado | API |
+| 002 | Registro de conclusão do desafio informando o nome de um aluno não existente e utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o nome do aluno informado não existe | API |
 | 003 | Registro de conclusão do desafio informando o nome de um desafio não existente e utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o nome do desafio não confere | API |
 | 004 | Registro de conclusão do desafio ao não informar os dados obrigatórios utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o preenchimento dos dados são obrigatórios | API |
 | 005 | Registro de conclusão do desafio utilizando credenciais de um usuário com perfil de aluno | Não deve registrar a conclusão do desafio e deve informar acesso negado para a operação | API |
