@@ -120,10 +120,9 @@ Baseado na ISO-29119-3.
 
 ## 4. Missões de Teste Exploratório 🕵️‍♀️
 
-**Test Charter:**
-* **Explore as operações de gerenciamento de desafios**
-* **Com a Heurística de VADER com foco na validação de tipagem dos dados**
-    * Para descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios
+**Explore as operações de gerenciamento de desafios**
+**Com a Heurística de VADER com foco na validação de tipagem dos dados**
+**Para descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios**
 
 ---
 
