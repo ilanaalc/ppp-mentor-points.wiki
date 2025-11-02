@@ -121,7 +121,9 @@ Baseado na ISO-29119-3.
 ## 4. Missões de Teste Exploratório 🕵️‍♀️
 
 **Explore as operações de gerenciamento de desafios**
+
 **Com a Heurística de VADER com foco na validação de tipagem dos dados**
+
 **Para descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios**
 
 ---
@@ -140,56 +142,14 @@ Baseado na ISO-29119-3.
 
 | ID | Condição | Resultado Esperado | Camada |
 | :--- | :--- | :--- | :--- |
-| 001 | Cadastro de usuário com o perfil de aluno informando todos os dados obrigatórios válidos | Deve realizar o cadastro com sucesso e informar a confirmação do cadastro | API |
-| 002 | Cadastro de usuário com o perfil de administrador informando todos os dados obrigatórios válidos | Deve realizar o cadastro com sucesso e informar a confirmação do cadastro | API |
-| 003 | Cadastro de usuário com o perfil de aluno não informando o nome da turma | Não deve realizar o cadastro no sistema e deve informar a obrigatoriedade do preenchimento da turma. | API |
-| 004 | Login de aluno com credenciais válidas | Deve gerar um token JWT com sucesso válido por 24 horas | API |
-| 005 | Login de administrador com credenciais válidas | Deve gerar um token JWT com sucesso válido por 24 horas | API |
-| 006 | Login com ausência de credenciais | Não deve gerar um token JWT e deve informar que o preenchimento das credenciais são obrigatórias | API |
-| 007 | Login com credenciais inválidas | Não deve gerar um token JWT e deve informar que as credenciais são inválidas | API |
-| 008 | Criação de desafio por um usuário administrador informando todos os dados obrigatórios válidos | Deve criar o desafio com sucesso e disponibilizar para os alunos da turma vinculada ao desafio | API |
-| 009 | Criação de desafio por um usuário administrador ao não informar todos os dados obrigatórios | Não deve criar o desafio e deve informar a obrigatoriedade do preenchimento de todos os dados solicitados | API |
-| 010 | Criação de desafio por um usuário aluno informando todos os dados obrigatórios válidos | Não deve criar o desafio por perfil de usuário sem autorização para a operação | API |
-| 011 | Criação de desafio sem autenticação de usuário | Não deve permitir a criação do desafio e deve informar acesso negado para a operação | API |
-| 012 | Consulta de desafios por turma para um usuário administrador | Deve retornar todos os desafios cadastrados da turma informada | API |
-| 013 | Consulta de desafios sem autenticação de usuário | Não deve permitir a consulta dos desafios e deve informar acesso negado para a operação | API |
-| 014 | Edição de desafio cadastrado por um usuário com o perfil de administrador | Deve permitir a edição dos dados com sucesso e deve refletir as alterações para os alunos e administradores ao consultar os desafios disponíveis | API |
-| 015 | Edição de desafio cadastrado por um usuário com o perfil de aluno | Não deve permitir a edição do desafio por perfil de usuário sem autorização para a operação | API |
-| 016 | Edição de desafios sem autenticação de usuário | Não deve permitir a edição do desafio e deve informar acesso negado para a operação | API |
-| 017 | Remoção de desafio existente por um usuário com perfil de administrador | Deve remover o desafio com sucesso e as alterações devem refletir para os alunos | API |
-| 018 | Remoção de desafio existente por um usuário com perfil de aluno | Não deve permitir a exclusão do desafio por perfil de usuário sem autorização para a operação | API |
-| 019 | Remoção de desafio não existente no sistema por um usuário com perfil de administrador | Não deve concluir a operação e deve informar que o desafio informado não existe | API |
-| 020 | Remoção de desafio sem autenticação de usuário | Não deve permitir a remoção do desafio e deve informar acesso negado para a operação | API |
-| 021 | Registro de conclusão do desafio informando todos os dados obrigatórios válidos e utilizando credenciais de um usuário administrador | Deve registrar a conclusão do desafio com sucesso e gerar um cupom para o aluno informado | API |
-| 022 | Registro de conclusão do desafio informando o nome de um aluno não existente e utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o nome do aluno informado não existe | API |
-| 023 | Registro de conclusão do desafio informando o nome de um desafio não existente e utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o nome do desafio não confere | API |
-| 024 | Registro de conclusão do desafio ao não informar os dados obrigatórios utilizando credenciais de um usuário administrador | Não deve registrar a conclusão do desafio e deve informar que o preenchimento dos dados são obrigatórios | API |
-| 025 | Registro de conclusão do desafio utilizando credenciais de um usuário com perfil de aluno | Não deve registrar a conclusão do desafio e deve informar acesso negado para a operação | API |
-| 026 | Consulta de cupons gerados para um único aluno utilizando credenciais de um usuário administrador | Deve retornar todos os cupons cadastrados para o aluno informado | API |
-| 027 | Consulta de cupons gerados para o aluno utilizando credenciais de um usuário com perfil de aluno | Deve retornar todos os cupons cadastrados para o aluno informado | API |
-| 028 | Registro de conclusão de desafio para um nome de usuário administrador utilizando credenciais de administrador | Não deve permitir o registro da conclusão do desafio e deve informar que a operação é exclusiva para alunos | API |
-| 029 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário administrador | Deve retornar todos os cupons cadastrados para os alunos da turma informada | API |
-| 030 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve informar acesso negado para a operação | API |
-| 031 | Consulta de cupons para uma turma que não possui cupons cadastrados utilizando credenciais de um usuário com perfil de administrador | Deve retornar uma mensagem informando que nenhum cupom foi encontrado para a turma informada | API |
-| 032 | Remoção de cupom existente por um usuário com perfil de administrador | Deve remover o cupom com sucesso e as alterações devem refletir para os alunos | API |
-| 033 | Remoção de cupom existente por um usuário com perfil de aluno | Não deve permitir a remoção do cupom por perfil de usuário sem autorização para a operação | API |
-| 034 | Remoção de cupom não existente no sistema por um usuário com perfil de administrador | Não deve concluir a operação e deve informar que o cupom informado não existe | API |
-| 036 | Remoção de cupom sem autenticação de usuário | Não deve permitir a remoção do cupom e deve informar acesso negado para a operação | API |
-| 037 | Cadastro de prêmio informando todos os dados obrigatórios válidos utilizando credenciais de um usuário administrador | Deve realizar o cadastro do prêmio com sucesso e disponibilizar a visualização para alunos e administradores | API |
-| 038 | Cadastro de prêmio informando todos os dados obrigatórios válidos utilizando credenciais de um usuário aluno | Não deve realizar o cadastro do prêmio e deve informar que o usuário não possui autorização para executar a operação | API |
-| 039 | Cadastro de prêmio informando todos os dados obrigatórios válidos sem autenticação de usuário | Não deve realizar o cadastro do prêmio e deve informar que o usuário não possui permissão para executar a operação | API |
-| 040 | Cadastro de prêmio informando um título já existente | Não deve realizar o cadastro do prêmio e deve informar que já existe um prêmio com o título informado | API |
-| 041 | Consulta de prêmios existentes por um usuário com perfil de administrador | Deve listar todos os prêmios cadastrados existentes | API |
-| 042 | Consulta de prêmios existentes por um usuário com perfil de aluno | Deve listar todos os prêmios cadastrados existentes | API |
-| 043 | Consulta de prêmios existentes por um usuário não cadastrado | Não deve realizar a consulta dos prêmios e deve informar que o usuário não possui permissão para executar a operação | API |
-| 044 | Consulta de prêmios sem prêmios disponíveis | Deve retornar uma mensagem informando que não existe nenhum prêmio disponível no momento | API |
-| 045 | Consulta de alunos cadastrados por um usuário com perfil de administrador | Deve listar todos os alunos cadastrados existentes | API |
-| 046 | Consulta de alunos cadastrados por um usuário com perfil de aluno | Não deve listar os alunos cadastrados e deve informar que o usuário não possui autorização para executar a operação | API |
-| 047 | Consulta de alunos cadastrados por um usuário não cadastrado | Não deve realizar a consulta dos alunos e deve informar que o usuário não possui permissão para executar a operação | API |
-| 048 | Consulta de alunos cadastrados por turma por um usuário administrador | Deve listar todos os alunos cadastrados somente da turma informada | API |
-| 049 | Consulta de alunos cadastrados por turma por um usuário com perfil de aluno | Não deve listar os alunos cadastrados por turma e deve informar que o usuário não possui autorização para executar a operação | API |
-| 050 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado para a turma informada | API |
-| 051 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado | API |
+| 001 | Cadastro de usuário com dados válidos | Deve retornar 201| API |
+| 002 | Cadastro de usuário com e-mail já utilizado | Deve retornar 400 e mensagem informando que o e-mail está em uso | API |
+| 003 | Login com credenciais válidas | Deve retornar 200 e Token JWT | API |
+| 004 | Login com credenciais inválidas| Deve retornar 400 com a mensagem informando credenciais inválidas | API |
+| 005 | Cadastro de desafio com dados válidos | Deve retornar 201 | API |
+| 006 | Cadastro de prêmio com dados válidos | Deve retornar 201 | API |
+| 007 | Registro de conclusão de desafio | Deve retornar 200 com a mensagem de desafio concluído e cupom gerado | API |
+
 
 ---
 
