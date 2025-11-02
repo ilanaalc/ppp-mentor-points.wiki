@@ -157,7 +157,6 @@ Cenário 6: Turma sem desafios disponíveis
 - Apenas administradores podem registrar conclusão de desafios
 - Para registrar conclusão, deve informar: usuário, desafio e título do desafio (validação)
 - Sistema deve gerar automaticamente um cupom na conclusão válida
-- Se o usuário possui teamId, deve ser incluído automaticamente no cupom
 - Alunos podem visualizar apenas seus próprios cupons
 - Administradores podem visualizar cupons de qualquer usuário
 - Cupons devem mostrar desafio relacionado e data de obtenção
@@ -195,14 +194,7 @@ Cenário 4: Administrador visualiza cupons de um aluno
   Então devo ver todos os cupons deste aluno
   E devo ter opção para remover cupons se necessário
 
-Cenário 5: Inclusão automática de teamId
-  Dado que um aluno possui teamId cadastrado
-  E eu sou um administrador registrando uma conclusão
-  Quando eu não informo teamId na conclusão
-  Então o sistema deve buscar automaticamente o teamId do usuário
-  E incluir no cupom gerado
-
-Cenário 6: Tentativa de registro sem autorização
+Cenário 5: Tentativa de registro sem autorização
   Dado que eu sou um aluno logado
   Quando eu tento registrar minha própria conclusão de desafio
   Então devo receber uma mensagem de erro "Acesso negado"
