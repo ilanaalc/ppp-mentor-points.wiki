@@ -349,6 +349,3 @@ Cenário 7: Sistema sem dados cadastrados
 - Sistema deve manter estabilidade durante testes de carga de 30 minutos
 - Banco de dados deve suportar operações concorrentes de leitura e escrita
 - Testes de stress devem validar comportamento com 150% da carga esperada
-
-*Documento gerado para fins de portfólio e planejamento de testes - Sistema MentorPoints v1.0*  
-*Data: 02 de novembro de 2025*  
