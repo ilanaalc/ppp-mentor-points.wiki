@@ -3,6 +3,33 @@
 > **Épico**: Sistema MentorPoints - Plataforma de Gamificação Educacional  
 > **Objetivo**: Desenvolver um sistema completo que permita administradores gerenciarem desafios educacionais e alunos acumularem cupons através da conclusão desses desafios, criando um ambiente gamificado de aprendizado.
 
+## 📋 **Resumo das Funcionalidades do Sistema**
+
+### **Funcionalidade 1 - Autenticação e Controle de Acesso**
+- Cadastro diferenciado por perfil (aluno/administrador)
+- Login seguro com JWT
+- Controle de sessão e permissões
+
+### **Funcionalidade 2 - Gestão de Desafios Educacionais**
+- CRUD completo de desafios por administradores
+- Visualização filtrada por turma para alunos
+- Organização por turma específica
+
+### **Funcionalidade 3 - Sistema de Gamificação**
+- Registro de conclusões de desafios
+- Geração automática de cupons
+- Validação de integridade nos registros
+
+### **Funcionalidade 4 - Acompanhamento de Progresso**
+- Visualização individual e coletiva de cupons
+- Gestão administrativa de cupons
+- Relatórios por turma
+
+### **Funcionalidade 5 - Sistema de Recompensas e Administração**
+- Catálogo de prêmios disponíveis
+- Gestão de estudantes por turma
+- Funcionalidades administrativas completas
+
 ---
 
 ## **US001 - Gestão de Autenticação e Usuários**
@@ -313,6 +340,15 @@ Cenário 7: Sistema sem dados cadastrados
   Quando um administrador acessa a lista de alunos
   Então deve ver uma mensagem "Nenhum aluno cadastrado"
 ```
+
+## 🚀 **Requisitos Não Funcionais**
+
+### **Performance e Testes de Carga**
+- Sistema deve suportar até 100 usuários simultâneos sem degradação de performance
+- Tempo de resposta das APIs deve ser inferior a 2 segundos para 95% das requisições
+- Sistema deve manter estabilidade durante testes de carga de 30 minutos
+- Banco de dados deve suportar operações concorrentes de leitura e escrita
+- Testes de stress devem validar comportamento com 150% da carga esperada
 
 *Documento gerado para fins de portfólio e planejamento de testes - Sistema MentorPoints v1.0*  
 *Data: 02 de novembro de 2025*  
