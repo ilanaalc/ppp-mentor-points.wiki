@@ -337,6 +337,3 @@ Cenário 7: Sistema sem dados cadastrados
 ### **Performance e Testes de Carga**
 - Sistema deve suportar até 100 usuários simultâneos sem degradação de performance
 - Tempo de resposta das APIs deve ser inferior a 2 segundos para 95% das requisições
-- Sistema deve manter estabilidade durante testes de carga de 30 minutos
-- Banco de dados deve suportar operações concorrentes de leitura e escrita
-- Testes de stress devem validar comportamento com 150% da carga esperada
