@@ -334,6 +334,6 @@ Cenário 7: Sistema sem dados cadastrados
 
 ## 🚀 **Requisitos Não Funcionais**
 
-### **Performance e Testes de Carga**
+### **Performance**
 - Sistema deve suportar até 100 usuários simultâneos sem degradação de performance
 - Tempo de resposta das APIs deve ser inferior a 2 segundos para 95% das requisições
