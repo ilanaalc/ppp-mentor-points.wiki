@@ -8,7 +8,7 @@ Baseado na ISO-29119-3.
 
 | Código | Descrição | Esforço |
 | :--- | :--- | :--- |
-| EP001 | Sistema Mentor Points - Plataforma de Gamificação Educacional | 80 H |
+| EP001 | Sistema Mentor Points - Plataforma de Gamificação Educacional | 10 dias |
 
 ---
 
@@ -16,17 +16,15 @@ Baseado na ISO-29119-3.
 
 | Código | Descrição | Esforço |
 | :--- | :--- | :--- |
-| US001 | Gestão de Autenticação e Usuário | 4H |
-| US002 | Gestão Completa de Desafios | |
-| US003 | Conclusão de Desafios e Geração de Cupons | |
-| US004 | Gestão de Cupons e Visualização por Turma | |
-| US005 | Gestão de Prêmios e Administração de Estudantes | |
+| US001 | Gestão de Autenticação e Usuário | 2 dias |
+| US002 | Gestão Completa de Desafios | 2 dias |
+| US003 | Conclusão de Desafios e Geração de Cupons | 2 dias |
+| US004 | Gestão de Cupons e Visualização por Turma | 2 dias |
+| US005 | Gestão de Prêmios e Administração de Estudantes | 2 dias |
 
 ---
 
 ## 3. Condições de Teste e Camadas
-
-Definir aqui.
 
 ### 3.1. US001: Gestão de Autenticação e Usuário
 
