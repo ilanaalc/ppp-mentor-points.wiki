@@ -25,7 +25,7 @@
 - Gestão administrativa de cupons
 - Relatórios por turma
 
-### **Funcionalidade 5 - Sistema de Recompensas e Administração**
+### **Funcionalidade 5 - Gestão de Recompensas e Administração**
 - Catálogo de prêmios disponíveis
 - Gestão de estudantes por turma
 - Funcionalidades administrativas completas
@@ -148,7 +148,7 @@ Cenário 6: Turma sem desafios disponíveis
 
 ---
 
-## **US003 - Sistema de Conclusão de Desafios e Geração de Cupons**
+## **US003 - Conclusão de Desafios e Geração de Cupons**
 **Como** um administrador e aluno do sistema  
 **Eu quero** registrar conclusões de desafios e visualizar cupons gerados  
 **Para que** possamos acompanhar o progresso dos alunos e suas conquistas  
@@ -270,7 +270,7 @@ Cenário 6: Tentativa de remover cupom inexistente
 
 ---
 
-## **US005 - Sistema de Prêmios e Administração de Estudantes**
+## **US005 - Gestão de Prêmios e Administração de Estudantes**
 **Como** um usuário do sistema (aluno ou administrador)  
 **Eu quero** visualizar prêmios disponíveis e gerenciar informações de estudantes  
 **Para que** eu possa conhecer as recompensas possíveis e administrar o sistema educacional  
