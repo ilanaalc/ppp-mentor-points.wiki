@@ -337,3 +337,5 @@ Cenário 7: Sistema sem dados cadastrados
 ### **Performance**
 - Sistema deve suportar até 100 usuários simultâneos sem degradação de performance
 - Tempo de resposta das APIs deve ser inferior a 2 segundos para 95% das requisições
+
+**Fonte do Material:** Dados gerados por IA com base nas regras de negócio da API Mentor Points. 
