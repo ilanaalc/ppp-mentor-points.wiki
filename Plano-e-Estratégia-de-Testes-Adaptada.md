@@ -178,4 +178,4 @@ São possíveis defeitos que possam ser encontrados durante a execução dos tes
 | 003  | Falhas de autenticação ou autorização | API |
 | 004  | Falta de tratamento de exceções | API |
 
-**Fonte do Material:** Template extraído do módulo de modelagem, documentação e execução de testes da mentoria em testes de software do Júlio de Lima. 
+**Fonte do Material:** Template extraído do módulo de lideração da mentoria em testes de software do Júlio de Lima. 
