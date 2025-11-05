@@ -54,7 +54,7 @@ Baseado na ISO-29119-3.
 | 017 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte | Deve retornar todos os desafios cadastrados somente para a turma do aluno | API | Sim |
 | 018 | Consulta de desafios por um usuário com perfil de aluno informando uma turma da qual não faz parte | Não deve retornar os desafios para a turma solicitada por não possuir vínculo com a turma | API | Sim |
 | 019 | Consulta de desafios por para um usuário administrador | Deve retornar todos os desafios cadastrados da turma informada | API | Sim |
-| 020 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte e que não possui desafios cadastrados | Deve informar que não existem desafios cadastrados para a turma informada | API | Sim |
+| 020 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte e que não possui desafios cadastrados | Deve retornar uma lista vazia | API | Sim |
 | 021 | Consulta de desafios sem autenticação de usuário | Não deve permitir a consulta dos desafios e deve informar acesso negado para a operação | API | Sim |
 | 022 | Edição de desafio cadastrado por um usuário com o perfil de administrador | Deve permitir a edição dos dados com sucesso e deve refletir as alterações para os alunos e administradores ao consultar os desafios disponíveis | API | Sim |
 | 023 | Edição de desafio cadastrado por um usuário com o perfil de aluno | Não deve permitir a edição do desafio por perfil de usuário sem autorização para a operação | API | Sim |
@@ -90,7 +90,7 @@ Baseado na ISO-29119-3.
 | 043 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário administrador | Deve retornar todos os cupons cadastrados para os alunos da turma informada | API | Sim |
 | 044 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve informar acesso negado para a operação | API | Sim |
 | 045 | Consulta de cupons gerados para um outro aluno da mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve informar acesso negado para a operação | API | Sim |
-| 046 | Consulta de cupons para uma turma que não possui cupons cadastrados utilizando credenciais de um usuário com perfil de administrador | Deve retornar uma mensagem informando que nenhum cupom foi encontrado para a turma informada | API | Sim |
+| 046 | Consulta de cupons para uma turma que não possui cupons cadastrados utilizando credenciais de um usuário com perfil de administrador | Deve retornar uma lista vazia | API | Sim |
 | 047 | Remoção de cupom existente por um usuário com perfil de administrador | Deve remover o cupom com sucesso e as alterações devem refletir para os alunos | API | Sim |
 | 048 | Remoção de cupom existente por um usuário com perfil de aluno | Não deve permitir a remoção do cupom por perfil de usuário sem autorização para a operação | API | Sim |
 | 049 | Remoção de cupom não existente no sistema por um usuário com perfil de administrador | Não deve concluir a operação e deve informar que o cupom informado não existe | API | Sim |
@@ -107,14 +107,14 @@ Baseado na ISO-29119-3.
 | 055 | Consulta de prêmios existentes por um usuário com perfil de administrador | Deve listar todos os prêmios cadastrados existentes | API | Sim |
 | 056 | Consulta de prêmios existentes por um usuário com perfil de aluno | Deve listar todos os prêmios cadastrados existentes | API | Sim |
 | 057 | Consulta de prêmios existentes por um usuário não cadastrado | Não deve realizar a consulta dos prêmios e deve informar que o usuário não possui permissão para executar a operação | API | Sim |
-| 058 | Consulta de prêmios sem prêmios disponíveis | Deve retornar uma mensagem informando que não existe nenhum prêmio disponível no momento | API | Sim |
+| 058 | Consulta de prêmios sem prêmios disponíveis | Deve retornar uma lista vazia | API | Sim |
 | 059 | Consulta de alunos cadastrados por um usuário com perfil de administrador | Deve listar todos os alunos cadastrados existentes | API | Sim |
 | 060 | Consulta de alunos cadastrados por um usuário com perfil de aluno | Não deve listar os alunos cadastrados e deve informar que o usuário não possui autorização para executar a operação | API | Sim |
 | 061 | Consulta de alunos cadastrados por um usuário não cadastrado | Não deve realizar a consulta dos alunos e deve informar que o usuário não possui permissão para executar a operação | API | Sim |
 | 062 | Consulta de alunos cadastrados por turma por um usuário administrador | Deve listar todos os alunos cadastrados somente da turma informada | API | Sim |
 | 063 | Consulta de alunos cadastrados por turma por um usuário com perfil de aluno | Não deve listar os alunos cadastrados por turma e deve informar que o usuário não possui autorização para executar a operação | API | Sim |
-| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado para a turma informada | API | Sim |
-| 065 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado | API |  Sim |
+| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API | Sim |
+| 065 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API |  Sim |
 
 ---
 
