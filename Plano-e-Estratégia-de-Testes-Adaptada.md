@@ -177,3 +177,5 @@ São possíveis defeitos que possam ser encontrados durante a execução dos tes
 | 002  | Mensagens de erros ausentes ou genéricas | API |
 | 003  | Falhas de autenticação ou autorização | API |
 | 004  | Falta de tratamento de exceções | API |
+
+**Fonte do Material:** Template extraído do módulo de modelagem, documentação e execução de testes da mentoria em testes de software do Júlio de Lima. 
