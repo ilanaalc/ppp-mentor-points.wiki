@@ -113,7 +113,7 @@ Baseado na ISO-29119-3.
 | 061 | Consulta de alunos cadastrados por um usuário não cadastrado | Não deve realizar a consulta dos alunos e deve informar que o usuário não possui permissão para executar a operação | API | Sim |
 | 062 | Consulta de alunos cadastrados por turma por um usuário administrador | Deve listar todos os alunos cadastrados somente da turma informada | API | Sim |
 | 063 | Consulta de alunos cadastrados por turma por um usuário com perfil de aluno | Não deve listar os alunos cadastrados por turma e deve informar que o usuário não possui autorização para executar a operação | API | Sim |
-| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API | Sim |
+| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API | Não |
 | 065 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API |  Sim |
 
 ---
