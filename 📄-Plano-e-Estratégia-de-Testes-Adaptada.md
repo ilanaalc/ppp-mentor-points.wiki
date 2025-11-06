@@ -40,8 +40,8 @@ Baseado na ISO-29119-3.
 | 008 | Login de administrador com credenciais válidas | Deve gerar um token JWT com sucesso válido por 24 horas | API | Sim |
 | 009 | Login com ausência de credenciais | Não deve gerar um token JWT e deve informar que o preenchimento das credenciais são obrigatórias | API | Sim |
 | 010 | Login com credenciais inválidas | Não deve gerar um token JWT e deve informar que as credenciais são inválidas | API | Sim |
-| 011 | Operação protegida com token expirado | Deve ocorrer um erro com status code 401 ao executar operação informando que o token está expirado | API | Sim |
-| 012 | Operação protegida com token inválido | Deve ocorrer um erro com status code 401 ao executar operação informando que o token é inválido | API | Sim |
+| 011 | Operação protegida com token expirado | Deve ocorrer um erro com status code 401 ao executar operação informando que o token está expirado | API | Não |
+| 012 | Operação protegida com token inválido | Deve ocorrer um erro com status code 401 ao executar operação informando que o token é inválido | API | Não |
 
 ### 3.2. US002: Gestão Completa de Desafios
 
