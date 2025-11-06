@@ -113,5 +113,6 @@ Nesta seção contém todos os defeitos encontrados durante a execução dos tes
 |[DF011](https://github.com/ilanaalc/ppp-mentor-points/issues/11) | Consulta de Cupons por Alunos sem Ordernação por Data - Mais Recente Primeiro| Média|  Condição de Testes 041 - Consulta de cupons gerados para o aluno tem mais de um desafio concluído | 05/11/2025 ás 14H33|
 |[DF012](https://github.com/ilanaalc/ppp-mentor-points/issues/12) | Cupons estão sendo Gerados para Usuários com Perfil de Administrador| Alta| Condição de Testes 042 - Registro de conclusão de desafio para um nome de usuário administrador utilizando credenciais de administrador | 05/11/2025 ás 14H14|
 |[DF013](https://github.com/ilanaalc/ppp-mentor-points/issues/13) | Possibilidade de Remover um Cupom que não Existe por um Usuário Administrador| Média| Condição de Testes 049 - Remoção de cupom não existente no sistema por um usuário com perfil de administrador | 05/11/2025 ás 14H14|
+|[DF014](https://github.com/ilanaalc/ppp-mentor-points/issues/14) | Possibilidade de Cadastrar um novo Prêmio com Dados que já Existem | Alta| Condição de Testes 054 - Cadastro de prêmio informando um título já existente | 06/11/2025 ás 10H26|
 
 
