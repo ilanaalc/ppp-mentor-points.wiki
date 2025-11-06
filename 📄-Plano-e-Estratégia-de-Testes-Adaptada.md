@@ -80,7 +80,7 @@ Baseado na ISO-29119-3.
 | 038 | Registro de conclusão do desafio sem informar o teamId utilizando credenciais de um usuário com perfil de administrador | Deve registrar a conclusão do desafio com sucesso e gerar um cupom para o aluno informado | API | Sim |
 | 039 | Consulta de cupons gerados para um único aluno utilizando credenciais de um usuário administrador | Deve retornar todos os cupons cadastrados para o aluno informado | API | Sim |
 | 040 | Consulta de cupons gerados para o aluno utilizando credenciais de um usuário com perfil de aluno | Deve retornar todos os cupons cadastrados para o aluno informado | API | Sim |
-| 041 | Consulta de cupons gerados para o aluno tem mais de um desafio concluído | Deve retornar todos os cupons cadastrados para o aluno ordenados por data considerando que a primeira da lista deve ser o mais recente | API | Sim |
+| 041 | Consulta de cupons gerados para o aluno tem mais de um desafio concluído | Deve retornar todos os cupons cadastrados para o aluno ordenados por data considerando que a primeira da lista deve ser o mais recente | API | Não |
 | 042 | Registro de conclusão de desafio para um nome de usuário administrador utilizando credenciais de administrador | Não deve permitir o registro da conclusão do desafio e deve informar que a operação é exclusiva para alunos | API | Sim |
 
 ### 3.4. US004: Gestão de Cupons e Visualização por Turma
