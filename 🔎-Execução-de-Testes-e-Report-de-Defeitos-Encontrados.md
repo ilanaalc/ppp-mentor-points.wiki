@@ -27,7 +27,7 @@
 | 014 | Criação de desafio por um usuário administrador ao não informar todos os dados obrigatórios | Não deve criar o desafio e deve informar a obrigatoriedade do preenchimento de todos os dados solicitados | API | | X |
 | 015 | Criação de desafio por um usuário aluno informando todos os dados obrigatórios válidos | Não deve criar o desafio por perfil de usuário sem autorização para a operação | API | X |
 | 016 | Criação de desafio sem autenticação de usuário | Não deve permitir a criação do desafio e deve informar acesso negado para a operação | API | X |
-| 017 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte | Deve retornar todos os desafios cadastrados somente para a turma do aluno | API | X |
+| 017 | Consulta de desafios por um usuário com perfil de aluno informando uma turma que faz parte | Deve retornar todos os desafios cadastrados somente para a turma do aluno | API | X |
 | 018 | Consulta de desafios por um usuário com perfil de aluno informando uma turma da qual não faz parte | Não deve retornar os desafios para a turma solicitada por não possuir vínculo com a turma | API | | X |
 | 019 | Consulta de desafios por para um usuário administrador | Deve retornar todos os desafios cadastrados da turma informada | API | X |
 | 020 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte e que não possui desafios cadastrados | Deve informar que não existem desafios cadastrados para a turma informada | API | X |
