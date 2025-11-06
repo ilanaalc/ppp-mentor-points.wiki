@@ -62,7 +62,7 @@ Baseado na ISO-29119-3.
 | 025 | Edição de desafios sem autenticação de usuário | Não deve permitir a edição do desafio e deve informar acesso negado para a operação | API | Sim |
 | 026 | Remoção de desafio existente por um usuário com perfil de administrador | Deve remover o desafio com sucesso e as alterações devem refletir para os alunos | API | Sim |
 | 027 | Remoção de desafio existente por um usuário com perfil de aluno | Não deve permitir a exclusão do desafio por perfil de usuário sem autorização para a operação | API | Sim |
-| 028 | Remoção de desafio não existente no sistema por um usuário com perfil de administrador | Não deve concluir a operação e deve informar que o desafio informado não existe | API | Sim |
+| 028 | Remoção de desafio não existente no sistema por um usuário com perfil de administrador | Não deve concluir a operação e deve informar que o desafio informado não existe | API | Não |
 | 029 | Remoção de desafio existente que possui cupons ativos para os alunos por um usuário com perfil de administrador | Não deve permitir a exclusão do desafio e deve informar que existem cupons ativos associados a alunos | API | Sim |
 | 030 | Remoção de desafio sem autenticação de usuário | Não deve permitir a remoção do desafio e deve informar acesso negado para a operação | API | Sim |
 
