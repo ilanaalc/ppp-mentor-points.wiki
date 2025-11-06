@@ -134,7 +134,6 @@ Baseado na ISO-29119-3.
 | :--- | :--- | :--- |
 | Performance | Operação de cadastro de usuário com 100 usuários simultâneos | Tempo de resposta da API deve ser inferior a 2 segundos para o percentil de 95 |
 | Performance | Operação de login de usuário com 100 usuários simultâneos | Tempo de resposta da API deve ser inferior a 2 segundos para o percentil de 95 |
-| Performance | Operação de consulta de cupons com 100 usuários simultâneos | Tempo de resposta da API deve ser inferior a 2 segundos para o percentil de 95 |
 
 ---
 
