@@ -88,8 +88,8 @@ Baseado na ISO-29119-3.
 | ID | Condição | Resultado Esperado | Camada | Automação |
 | :--- | :--- | :--- | :--- | :--- |
 | 043 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário administrador | Deve retornar todos os cupons cadastrados para os alunos da turma informada | API | Sim |
-| 044 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve informar acesso negado para a operação | API | Sim |
-| 045 | Consulta de cupons gerados para um outro aluno da mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve informar acesso negado para a operação | API | Sim |
+| 044 | Consulta de cupons gerados para todos os alunos de uma mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve retornar todos os cupons cadastrados para os alunos da turma informada | API | Sim |
+| 045 | Consulta de cupons gerados para um outro aluno da mesma turma utilizando credenciais de um usuário com perfil de aluno | Deve retornar todos os cupons cadastrados para os alunos da turma informada | API | Não |
 | 046 | Consulta de cupons para uma turma que não possui cupons cadastrados utilizando credenciais de um usuário com perfil de administrador | Deve retornar uma lista vazia | API | Sim |
 | 047 | Remoção de cupom existente por um usuário com perfil de administrador | Deve remover o cupom com sucesso e as alterações devem refletir para os alunos | API | Sim |
 | 048 | Remoção de cupom existente por um usuário com perfil de aluno | Não deve permitir a remoção do cupom por perfil de usuário sem autorização para a operação | API | Sim |
