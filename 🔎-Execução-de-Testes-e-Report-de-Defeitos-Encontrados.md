@@ -90,8 +90,8 @@
 | 061 | Consulta de alunos cadastrados por um usuário não cadastrado | Não deve realizar a consulta dos alunos e deve informar que o usuário não possui permissão para executar a operação | API | X |
 | 062 | Consulta de alunos cadastrados por turma por um usuário administrador | Deve listar todos os alunos cadastrados somente da turma informada | API | X |
 | 063 | Consulta de alunos cadastrados por turma por um usuário com perfil de aluno | Não deve listar os alunos cadastrados por turma e deve informar que o usuário não possui autorização para executar a operação | API | X |
-| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado para a turma informada | API | X |
-| 065 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve informar que não existe nenhum aluno cadastrado | API | X |
+| 064 | Consulta de alunos por turma quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia | API | X |
+| 065 | Consulta de alunos quando ainda não existem alunos cadastrados | Deve retornar uma lista vazia| API | X |
 
 
 ## 🐞 Defeitos Encontrados
