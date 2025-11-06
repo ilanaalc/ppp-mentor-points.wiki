@@ -107,7 +107,7 @@ Baseado na ISO-29119-3.
 | 055 | Consulta de prêmios existentes por um usuário com perfil de administrador | Deve listar todos os prêmios cadastrados existentes | API | Sim |
 | 056 | Consulta de prêmios existentes por um usuário com perfil de aluno | Deve listar todos os prêmios cadastrados existentes | API | Sim |
 | 057 | Consulta de prêmios existentes por um usuário não cadastrado | Não deve realizar a consulta dos prêmios e deve informar que o usuário não possui permissão para executar a operação | API | Sim |
-| 058 | Consulta de prêmios sem prêmios disponíveis | Deve retornar uma lista vazia | API | Sim |
+| 058 | Consulta de prêmios sem prêmios disponíveis | Deve retornar uma lista vazia | API | Não |
 | 059 | Consulta de alunos cadastrados por um usuário com perfil de administrador | Deve listar todos os alunos cadastrados existentes | API | Sim |
 | 060 | Consulta de alunos cadastrados por um usuário com perfil de aluno | Não deve listar os alunos cadastrados e deve informar que o usuário não possui autorização para executar a operação | API | Sim |
 | 061 | Consulta de alunos cadastrados por um usuário não cadastrado | Não deve realizar a consulta dos alunos e deve informar que o usuário não possui permissão para executar a operação | API | Sim |
