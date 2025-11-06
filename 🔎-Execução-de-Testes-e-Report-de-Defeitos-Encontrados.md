@@ -30,7 +30,7 @@
 | 017 | Consulta de desafios por um usuário com perfil de aluno informando uma turma que faz parte | Deve retornar todos os desafios cadastrados somente para a turma do aluno | API | X |
 | 018 | Consulta de desafios por um usuário com perfil de aluno informando uma turma da qual não faz parte | Não deve retornar os desafios para a turma solicitada por não possuir vínculo com a turma | API | | X |
 | 019 | Consulta de desafios por para um usuário administrador | Deve retornar todos os desafios cadastrados da turma informada | API | X |
-| 020 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte e que não possui desafios cadastrados | Deve informar que não existem desafios cadastrados para a turma informada | API | X |
+| 020 | Consulta de desafios por um usuário com perfil de aluno informando uma a turma que faz parte e que não possui desafios cadastrados | Deve retornar uma lista vazia | API | X |
 | 021 | Consulta de desafios sem autenticação de usuário | Não deve permitir a consulta dos desafios e deve informar acesso negado para a operação | API |  X |
 | 022 | Edição de desafio cadastrado por um usuário com o perfil de administrador | Deve permitir a edição dos dados com sucesso e deve refletir as alterações para os alunos e administradores ao consultar os desafios disponíveis | API | X |
 | 023 | Edição de desafio cadastrado por um usuário com o perfil de aluno | Não deve permitir a edição do desafio por perfil de usuário sem autorização para a operação | API | X |
