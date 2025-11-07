@@ -23,11 +23,11 @@ Para explorar os detalhes de cada etapa do projeto, consulte as seguintes págin
 
 | Tópico | Conteúdo Principal | Onde Encontrar |
 | :--- | :--- | :--- |
-| **Planejamento e Estratégia** | Documentação do plano e estratégia de testes adaptada para o projeto. | **📄 Plano e Estratégia de Testes Adaptada** |
-| **Requisitos** | Especificação das funcionalidades da API através das Histórias de Usuário. | **📚 Histórias de Usuário** |
-| **Testes Exploratórios (Relatório)** | Relatórios das sessões de testes exploratórios, incluindo o *Test Charter* e a aplicação da heurística VADER. | **📝 Relatório de Sessão ‐ Test Charter com VADER** |
-| **Execução e Defeitos** | Detalhes da execução dos testes de API e o registro de defeitos encontrados. Os reports seguem a estrutura de gestão de defeitos padrão, incluindo: ID, Título, Testador, Data e Hora, Resultado Esperado, Resultado Atual, Evidências, Prioridade, Severidade, Informações sobre o Software, Rastreabilidade e Status. | **🔎 Execução de Testes e Report de Defeitos Encontrados** |
-| **Automação** | Implementação de testes automatizados de API Rest e de performance, com foco em boas práticas e CI/CD. | **🤖 Automação de Testes de API Rest e Performance** |
+| **Planejamento e Estratégia** | Documentação do plano e estratégia de testes adaptada para o projeto. | **[📄 Plano e Estratégia de Testes Adaptada](https://github.com/ilanaalc/ppp-mentor-points/wiki/%F0%9F%93%84-Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada)** |
+| **Requisitos** | Especificação das funcionalidades da API através das Histórias de Usuário. | **[📚 Histórias de Usuário](https://github.com/ilanaalc/ppp-mentor-points/wiki/%F0%9F%93%9A--Hist%C3%B3rias-de-Usu%C3%A1rio)** |
+| **Testes Exploratórios (Relatório)** | Relatórios das sessões de testes exploratórios, incluindo o *Test Charter* e a aplicação da heurística VADER. | **[📝 Relatório de Sessão ‐ Test Charter com VADER](https://github.com/ilanaalc/ppp-mentor-points/wiki/%F0%9F%93%9D-Relat%C3%B3rio-de-Sess%C3%A3o-%E2%80%90-Test-Charter-com-VADER)** |
+| **Execução e Defeitos** | Detalhes da execução dos testes de API e o registro de defeitos encontrados. Os reports seguem a estrutura de gestão de defeitos padrão, incluindo: ID, Título, Testador, Data e Hora, Resultado Esperado, Resultado Atual, Evidências, Prioridade, Severidade, Informações sobre o Software, Rastreabilidade e Status. | **[🔎 Execução de Testes e Report de Defeitos Encontrados](https://github.com/ilanaalc/ppp-mentor-points/wiki/%F0%9F%94%8E-Execu%C3%A7%C3%A3o-de-Testes-e-Report-de-Defeitos-Encontrados)** |
+| **Automação** | Implementação de testes automatizados de API Rest e de performance, com foco em boas práticas e CI/CD. | **[🤖 Automação de Testes de API Rest e Performance](https://github.com/ilanaalc/ppp-mentor-points/wiki/%F0%9F%A4%96-Automa%C3%A7%C3%A3o-de-Testes-de-API-Rest-e-Performance)** |
 
 Sinta-se à vontade para navegar pelas páginas e conhecer o ciclo completo de testes aplicado a este projeto.
 
