@@ -33,4 +33,4 @@ Sinta-se à vontade para navegar pelas páginas e conhecer o ciclo completo de t
 
 ## 💻 Conexão
 * **Nome:** Ilana Alcantara
-* **LinkedIn:** [[LinkedIn](https://www.linkedin.com/in/ilana-alcantara/)]
+* [LinkedIn](https://www.linkedin.com/in/ilana-alcantara/)
