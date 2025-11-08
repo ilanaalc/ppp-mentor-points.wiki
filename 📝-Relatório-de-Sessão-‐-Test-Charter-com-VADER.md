@@ -16,7 +16,7 @@ Este relatório foi elaborado seguindo a metodologia **Session-Based Test Manage
 
 **Com a Heurística de VADER com foco na validação de tipagem dos dados**
 
-**Para descobrir se o software lida bem com situações onde o usuário tenta ações contrárias a regra de negócios**
+**Para descobrir se a API lida bem com situações onde o usuário tenta ações contrárias a regra de negócios**
 
 ---
 
